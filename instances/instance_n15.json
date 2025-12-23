@@ -1,0 +1,1887 @@
+{
+  "name": "instance_n15",
+  "num_vertices": 16,
+  "num_zones": 4,
+  "vertices": [
+    {
+      "id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "type": "hub"
+    },
+    {
+      "id": 1,
+      "x": 9.71272389658499,
+      "y": 12.846800977036908,
+      "type": "delivery"
+    },
+    {
+      "id": 2,
+      "x": 41.65175873033585,
+      "y": 14.693021144459514,
+      "type": "delivery"
+    },
+    {
+      "id": 3,
+      "x": 86.10789901565252,
+      "y": 8.433829949209017,
+      "type": "delivery"
+    },
+    {
+      "id": 4,
+      "x": 53.258183603053425,
+      "y": 34.89779286587118,
+      "type": "delivery"
+    },
+    {
+      "id": 5,
+      "x": 81.68779570364318,
+      "y": 19.369615704977292,
+      "type": "delivery"
+    },
+    {
+      "id": 6,
+      "x": 35.34949913983479,
+      "y": 35.04167551660598,
+      "type": "delivery"
+    },
+    {
+      "id": 7,
+      "x": 27.064701726585,
+      "y": 5.150349822130057,
+      "type": "delivery"
+    },
+    {
+      "id": 8,
+      "x": 44.26482140736965,
+      "y": 12.885214977538059,
+      "type": "delivery"
+    },
+    {
+      "id": 9,
+      "x": 58.783951803919145,
+      "y": 11.288926531326418,
+      "type": "delivery"
+    },
+    {
+      "id": 10,
+      "x": 33.391307636227694,
+      "y": 45.34895374762493,
+      "type": "delivery"
+    },
+    {
+      "id": 11,
+      "x": 86.4858787056049,
+      "y": 13.348810524064557,
+      "type": "delivery"
+    },
+    {
+      "id": 12,
+      "x": 17.795755798835096,
+      "y": 76.10646599229214,
+      "type": "delivery"
+    },
+    {
+      "id": 13,
+      "x": 6.911237733529032,
+      "y": 87.00354932812887,
+      "type": "delivery"
+    },
+    {
+      "id": 14,
+      "x": 56.60672771128345,
+      "y": 28.878953473540697,
+      "type": "delivery"
+    },
+    {
+      "id": 15,
+      "x": 80.4053879775621,
+      "y": 74.19152727319852,
+      "type": "delivery"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "distance": 54.8,
+      "risk": 4.09,
+      "battery": 27.4
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "distance": 36.28,
+      "risk": 8.21,
+      "battery": 18.14
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "distance": 55.06,
+      "risk": 2.86,
+      "battery": 27.53
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "distance": 15.45,
+      "risk": 6.48,
+      "battery": 7.72
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "distance": 44.07,
+      "risk": 5.74,
+      "battery": 22.04
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "distance": 20.94,
+      "risk": 8.28,
+      "battery": 10.47
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "distance": 50.37,
+      "risk": 3.84,
+      "battery": 25.19
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "distance": 37.56,
+      "risk": 4.58,
+      "battery": 18.78
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "distance": 39.7,
+      "risk": 7.92,
+      "battery": 19.85
+    },
+    {
+      "from": 0,
+      "to": 10,
+      "distance": 17.25,
+      "risk": 5.61,
+      "battery": 8.62
+    },
+    {
+      "from": 0,
+      "to": 11,
+      "distance": 51.72,
+      "risk": 7.16,
+      "battery": 25.86
+    },
+    {
+      "from": 0,
+      "to": 12,
+      "distance": 41.46,
+      "risk": 6.75,
+      "battery": 20.73
+    },
+    {
+      "from": 0,
+      "to": 13,
+      "distance": 56.8,
+      "risk": 7.0,
+      "battery": 28.4
+    },
+    {
+      "from": 0,
+      "to": 14,
+      "distance": 22.13,
+      "risk": 9.01,
+      "battery": 11.07
+    },
+    {
+      "from": 0,
+      "to": 15,
+      "distance": 38.86,
+      "risk": 5.38,
+      "battery": 19.43
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "distance": 54.8,
+      "risk": 7.02,
+      "battery": 27.4
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "distance": 31.99,
+      "risk": 4.37,
+      "battery": 16.0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "distance": 76.52,
+      "risk": 1.29,
+      "battery": 38.26
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "distance": 48.81,
+      "risk": 7.79,
+      "battery": 24.41
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "distance": 72.27,
+      "risk": 2.63,
+      "battery": 36.14
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "distance": 33.91,
+      "risk": 8.38,
+      "battery": 16.95
+    },
+    {
+      "from": 1,
+      "to": 7,
+      "distance": 18.98,
+      "risk": 9.22,
+      "battery": 9.49
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "distance": 34.55,
+      "risk": 6.92,
+      "battery": 17.28
+    },
+    {
+      "from": 1,
+      "to": 9,
+      "distance": 49.1,
+      "risk": 2.53,
+      "battery": 24.55
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "distance": 40.21,
+      "risk": 4.03,
+      "battery": 20.11
+    },
+    {
+      "from": 1,
+      "to": 11,
+      "distance": 76.77,
+      "risk": 4.52,
+      "battery": 38.39
+    },
+    {
+      "from": 1,
+      "to": 12,
+      "distance": 63.77,
+      "risk": 1.66,
+      "battery": 31.89
+    },
+    {
+      "from": 1,
+      "to": 13,
+      "distance": 74.21,
+      "risk": 5.11,
+      "battery": 37.1
+    },
+    {
+      "from": 1,
+      "to": 14,
+      "distance": 49.56,
+      "risk": 6.16,
+      "battery": 24.78
+    },
+    {
+      "from": 1,
+      "to": 15,
+      "distance": 93.6,
+      "risk": 4.02,
+      "battery": 46.8
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "distance": 36.28,
+      "risk": 2.7,
+      "battery": 18.14
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "distance": 31.99,
+      "risk": 1.79,
+      "battery": 16.0
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "distance": 44.89,
+      "risk": 6.65,
+      "battery": 22.45
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "distance": 23.3,
+      "risk": 1.12,
+      "battery": 11.65
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "distance": 40.31,
+      "risk": 4.17,
+      "battery": 20.15
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "distance": 21.3,
+      "risk": 3.06,
+      "battery": 10.65
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "distance": 17.43,
+      "risk": 5.79,
+      "battery": 8.72
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "distance": 3.18,
+      "risk": 7.51,
+      "battery": 1.59
+    },
+    {
+      "from": 2,
+      "to": 9,
+      "distance": 17.47,
+      "risk": 9.18,
+      "battery": 8.73
+    },
+    {
+      "from": 2,
+      "to": 10,
+      "distance": 31.75,
+      "risk": 6.75,
+      "battery": 15.87
+    },
+    {
+      "from": 2,
+      "to": 11,
+      "distance": 44.85,
+      "risk": 9.93,
+      "battery": 22.43
+    },
+    {
+      "from": 2,
+      "to": 12,
+      "distance": 65.88,
+      "risk": 9.68,
+      "battery": 32.94
+    },
+    {
+      "from": 2,
+      "to": 13,
+      "distance": 80.22,
+      "risk": 6.67,
+      "battery": 40.11
+    },
+    {
+      "from": 2,
+      "to": 14,
+      "distance": 20.61,
+      "risk": 3.1,
+      "battery": 10.31
+    },
+    {
+      "from": 2,
+      "to": 15,
+      "distance": 71.01,
+      "risk": 5.35,
+      "battery": 35.5
+    },
+    {
+      "from": 3,
+      "to": 0,
+      "distance": 55.06,
+      "risk": 2.6,
+      "battery": 27.53
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "distance": 76.52,
+      "risk": 9.93,
+      "battery": 38.26
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "distance": 44.89,
+      "risk": 5.0,
+      "battery": 22.45
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "distance": 42.18,
+      "risk": 7.76,
+      "battery": 21.09
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "distance": 11.8,
+      "risk": 1.4,
+      "battery": 5.9
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "distance": 57.31,
+      "risk": 2.21,
+      "battery": 28.65
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "distance": 59.13,
+      "risk": 2.74,
+      "battery": 29.57
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "distance": 42.08,
+      "risk": 3.31,
+      "battery": 21.04
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "distance": 27.47,
+      "risk": 4.17,
+      "battery": 13.74
+    },
+    {
+      "from": 3,
+      "to": 10,
+      "distance": 64.36,
+      "risk": 3.45,
+      "battery": 32.18
+    },
+    {
+      "from": 3,
+      "to": 11,
+      "distance": 4.93,
+      "risk": 4.91,
+      "battery": 2.46
+    },
+    {
+      "from": 3,
+      "to": 12,
+      "distance": 96.16,
+      "risk": 4.78,
+      "battery": 48.08
+    },
+    {
+      "from": 3,
+      "to": 13,
+      "distance": 111.56,
+      "risk": 1.98,
+      "battery": 55.78
+    },
+    {
+      "from": 3,
+      "to": 14,
+      "distance": 35.89,
+      "risk": 1.56,
+      "battery": 17.95
+    },
+    {
+      "from": 3,
+      "to": 15,
+      "distance": 66.0,
+      "risk": 4.2,
+      "battery": 33.0
+    },
+    {
+      "from": 4,
+      "to": 0,
+      "distance": 15.45,
+      "risk": 1.8,
+      "battery": 7.72
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "distance": 48.81,
+      "risk": 4.9,
+      "battery": 24.41
+    },
+    {
+      "from": 4,
+      "to": 2,
+      "distance": 23.3,
+      "risk": 1.08,
+      "battery": 11.65
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "distance": 42.18,
+      "risk": 5.82,
+      "battery": 21.09
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "distance": 32.39,
+      "risk": 1.66,
+      "battery": 16.2
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "distance": 17.91,
+      "risk": 7.25,
+      "battery": 8.95
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "distance": 39.64,
+      "risk": 4.64,
+      "battery": 19.82
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "distance": 23.78,
+      "risk": 9.87,
+      "battery": 11.89
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "distance": 24.25,
+      "risk": 3.36,
+      "battery": 12.12
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "distance": 22.45,
+      "risk": 5.25,
+      "battery": 11.22
+    },
+    {
+      "from": 4,
+      "to": 11,
+      "distance": 39.6,
+      "risk": 7.76,
+      "battery": 19.8
+    },
+    {
+      "from": 4,
+      "to": 12,
+      "distance": 54.37,
+      "risk": 4.01,
+      "battery": 27.18
+    },
+    {
+      "from": 4,
+      "to": 13,
+      "distance": 69.74,
+      "risk": 4.14,
+      "battery": 34.87
+    },
+    {
+      "from": 4,
+      "to": 14,
+      "distance": 6.89,
+      "risk": 6.75,
+      "battery": 3.44
+    },
+    {
+      "from": 4,
+      "to": 15,
+      "distance": 47.76,
+      "risk": 9.73,
+      "battery": 23.88
+    },
+    {
+      "from": 5,
+      "to": 0,
+      "distance": 44.07,
+      "risk": 8.95,
+      "battery": 22.04
+    },
+    {
+      "from": 5,
+      "to": 1,
+      "distance": 72.27,
+      "risk": 4.77,
+      "battery": 36.14
+    },
+    {
+      "from": 5,
+      "to": 2,
+      "distance": 40.31,
+      "risk": 7.46,
+      "battery": 20.15
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "distance": 11.8,
+      "risk": 7.11,
+      "battery": 5.9
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "distance": 32.39,
+      "risk": 4.35,
+      "battery": 16.2
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "distance": 48.92,
+      "risk": 3.11,
+      "battery": 24.46
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "distance": 56.44,
+      "risk": 1.71,
+      "battery": 28.22
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "distance": 37.98,
+      "risk": 8.91,
+      "battery": 18.99
+    },
+    {
+      "from": 5,
+      "to": 9,
+      "distance": 24.29,
+      "risk": 1.51,
+      "battery": 12.14
+    },
+    {
+      "from": 5,
+      "to": 10,
+      "distance": 54.84,
+      "risk": 5.67,
+      "battery": 27.42
+    },
+    {
+      "from": 5,
+      "to": 11,
+      "distance": 7.7,
+      "risk": 5.84,
+      "battery": 3.85
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "distance": 85.45,
+      "risk": 2.32,
+      "battery": 42.72
+    },
+    {
+      "from": 5,
+      "to": 13,
+      "distance": 100.83,
+      "risk": 6.9,
+      "battery": 50.41
+    },
+    {
+      "from": 5,
+      "to": 14,
+      "distance": 26.82,
+      "risk": 9.24,
+      "battery": 13.41
+    },
+    {
+      "from": 5,
+      "to": 15,
+      "distance": 54.84,
+      "risk": 7.99,
+      "battery": 27.42
+    },
+    {
+      "from": 6,
+      "to": 0,
+      "distance": 20.94,
+      "risk": 4.5,
+      "battery": 10.47
+    },
+    {
+      "from": 6,
+      "to": 1,
+      "distance": 33.91,
+      "risk": 2.14,
+      "battery": 16.95
+    },
+    {
+      "from": 6,
+      "to": 2,
+      "distance": 21.3,
+      "risk": 9.77,
+      "battery": 10.65
+    },
+    {
+      "from": 6,
+      "to": 3,
+      "distance": 57.31,
+      "risk": 5.65,
+      "battery": 28.65
+    },
+    {
+      "from": 6,
+      "to": 4,
+      "distance": 17.91,
+      "risk": 6.67,
+      "battery": 8.95
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "distance": 48.92,
+      "risk": 8.22,
+      "battery": 24.46
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "distance": 31.02,
+      "risk": 4.48,
+      "battery": 15.51
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "distance": 23.88,
+      "risk": 1.56,
+      "battery": 11.94
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "distance": 33.37,
+      "risk": 2.22,
+      "battery": 16.68
+    },
+    {
+      "from": 6,
+      "to": 10,
+      "distance": 10.49,
+      "risk": 7.02,
+      "battery": 5.25
+    },
+    {
+      "from": 6,
+      "to": 11,
+      "distance": 55.55,
+      "risk": 4.15,
+      "battery": 27.77
+    },
+    {
+      "from": 6,
+      "to": 12,
+      "distance": 44.66,
+      "risk": 8.84,
+      "battery": 22.33
+    },
+    {
+      "from": 6,
+      "to": 13,
+      "distance": 59.23,
+      "risk": 7.66,
+      "battery": 29.62
+    },
+    {
+      "from": 6,
+      "to": 14,
+      "distance": 22.13,
+      "risk": 9.82,
+      "battery": 11.07
+    },
+    {
+      "from": 6,
+      "to": 15,
+      "distance": 59.69,
+      "risk": 7.02,
+      "battery": 29.84
+    },
+    {
+      "from": 7,
+      "to": 0,
+      "distance": 50.37,
+      "risk": 3.73,
+      "battery": 25.19
+    },
+    {
+      "from": 7,
+      "to": 1,
+      "distance": 18.98,
+      "risk": 8.12,
+      "battery": 9.49
+    },
+    {
+      "from": 7,
+      "to": 2,
+      "distance": 17.43,
+      "risk": 1.25,
+      "battery": 8.72
+    },
+    {
+      "from": 7,
+      "to": 3,
+      "distance": 59.13,
+      "risk": 5.69,
+      "battery": 29.57
+    },
+    {
+      "from": 7,
+      "to": 4,
+      "distance": 39.64,
+      "risk": 8.84,
+      "battery": 19.82
+    },
+    {
+      "from": 7,
+      "to": 5,
+      "distance": 56.44,
+      "risk": 5.63,
+      "battery": 28.22
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "distance": 31.02,
+      "risk": 2.24,
+      "battery": 15.51
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "distance": 18.86,
+      "risk": 5.5,
+      "battery": 9.43
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "distance": 32.31,
+      "risk": 5.91,
+      "battery": 16.15
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "distance": 40.69,
+      "risk": 4.32,
+      "battery": 20.35
+    },
+    {
+      "from": 7,
+      "to": 11,
+      "distance": 59.98,
+      "risk": 9.04,
+      "battery": 29.99
+    },
+    {
+      "from": 7,
+      "to": 12,
+      "distance": 71.56,
+      "risk": 4.06,
+      "battery": 35.78
+    },
+    {
+      "from": 7,
+      "to": 13,
+      "distance": 84.3,
+      "risk": 3.45,
+      "battery": 42.15
+    },
+    {
+      "from": 7,
+      "to": 14,
+      "distance": 37.89,
+      "risk": 5.56,
+      "battery": 18.95
+    },
+    {
+      "from": 7,
+      "to": 15,
+      "distance": 87.25,
+      "risk": 2.83,
+      "battery": 43.62
+    },
+    {
+      "from": 8,
+      "to": 0,
+      "distance": 37.56,
+      "risk": 3.9,
+      "battery": 18.78
+    },
+    {
+      "from": 8,
+      "to": 1,
+      "distance": 34.55,
+      "risk": 4.58,
+      "battery": 17.28
+    },
+    {
+      "from": 8,
+      "to": 2,
+      "distance": 3.18,
+      "risk": 9.44,
+      "battery": 1.59
+    },
+    {
+      "from": 8,
+      "to": 3,
+      "distance": 42.08,
+      "risk": 1.72,
+      "battery": 21.04
+    },
+    {
+      "from": 8,
+      "to": 4,
+      "distance": 23.78,
+      "risk": 2.77,
+      "battery": 11.89
+    },
+    {
+      "from": 8,
+      "to": 5,
+      "distance": 37.98,
+      "risk": 2.8,
+      "battery": 18.99
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "distance": 23.88,
+      "risk": 9.96,
+      "battery": 11.94
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "distance": 18.86,
+      "risk": 9.02,
+      "battery": 9.43
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "distance": 14.61,
+      "risk": 2.75,
+      "battery": 7.3
+    },
+    {
+      "from": 8,
+      "to": 10,
+      "distance": 34.24,
+      "risk": 6.08,
+      "battery": 17.12
+    },
+    {
+      "from": 8,
+      "to": 11,
+      "distance": 42.22,
+      "risk": 1.77,
+      "battery": 21.11
+    },
+    {
+      "from": 8,
+      "to": 12,
+      "distance": 68.54,
+      "risk": 3.85,
+      "battery": 34.27
+    },
+    {
+      "from": 8,
+      "to": 13,
+      "distance": 83.0,
+      "risk": 4.07,
+      "battery": 41.5
+    },
+    {
+      "from": 8,
+      "to": 14,
+      "distance": 20.2,
+      "risk": 5.84,
+      "battery": 10.1
+    },
+    {
+      "from": 8,
+      "to": 15,
+      "distance": 71.17,
+      "risk": 9.36,
+      "battery": 35.58
+    },
+    {
+      "from": 9,
+      "to": 0,
+      "distance": 39.7,
+      "risk": 8.28,
+      "battery": 19.85
+    },
+    {
+      "from": 9,
+      "to": 1,
+      "distance": 49.1,
+      "risk": 5.81,
+      "battery": 24.55
+    },
+    {
+      "from": 9,
+      "to": 2,
+      "distance": 17.47,
+      "risk": 8.07,
+      "battery": 8.73
+    },
+    {
+      "from": 9,
+      "to": 3,
+      "distance": 27.47,
+      "risk": 5.36,
+      "battery": 13.74
+    },
+    {
+      "from": 9,
+      "to": 4,
+      "distance": 24.25,
+      "risk": 7.58,
+      "battery": 12.12
+    },
+    {
+      "from": 9,
+      "to": 5,
+      "distance": 24.29,
+      "risk": 7.99,
+      "battery": 12.14
+    },
+    {
+      "from": 9,
+      "to": 6,
+      "distance": 33.37,
+      "risk": 3.31,
+      "battery": 16.68
+    },
+    {
+      "from": 9,
+      "to": 7,
+      "distance": 32.31,
+      "risk": 8.49,
+      "battery": 16.15
+    },
+    {
+      "from": 9,
+      "to": 8,
+      "distance": 14.61,
+      "risk": 6.2,
+      "battery": 7.3
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "distance": 42.48,
+      "risk": 5.38,
+      "battery": 21.24
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "distance": 27.78,
+      "risk": 4.56,
+      "battery": 13.89
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "distance": 76.69,
+      "risk": 3.02,
+      "battery": 38.34
+    },
+    {
+      "from": 9,
+      "to": 13,
+      "distance": 91.78,
+      "risk": 5.51,
+      "battery": 45.89
+    },
+    {
+      "from": 9,
+      "to": 14,
+      "distance": 17.72,
+      "risk": 2.13,
+      "battery": 8.86
+    },
+    {
+      "from": 9,
+      "to": 15,
+      "distance": 66.51,
+      "risk": 6.71,
+      "battery": 33.26
+    },
+    {
+      "from": 10,
+      "to": 0,
+      "distance": 17.25,
+      "risk": 9.08,
+      "battery": 8.62
+    },
+    {
+      "from": 10,
+      "to": 1,
+      "distance": 40.21,
+      "risk": 8.11,
+      "battery": 20.11
+    },
+    {
+      "from": 10,
+      "to": 2,
+      "distance": 31.75,
+      "risk": 6.48,
+      "battery": 15.87
+    },
+    {
+      "from": 10,
+      "to": 3,
+      "distance": 64.36,
+      "risk": 5.45,
+      "battery": 32.18
+    },
+    {
+      "from": 10,
+      "to": 4,
+      "distance": 22.45,
+      "risk": 7.26,
+      "battery": 11.22
+    },
+    {
+      "from": 10,
+      "to": 5,
+      "distance": 54.84,
+      "risk": 2.1,
+      "battery": 27.42
+    },
+    {
+      "from": 10,
+      "to": 6,
+      "distance": 10.49,
+      "risk": 1.47,
+      "battery": 5.25
+    },
+    {
+      "from": 10,
+      "to": 7,
+      "distance": 40.69,
+      "risk": 8.75,
+      "battery": 20.35
+    },
+    {
+      "from": 10,
+      "to": 8,
+      "distance": 34.24,
+      "risk": 4.26,
+      "battery": 17.12
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "distance": 42.48,
+      "risk": 7.02,
+      "battery": 21.24
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "distance": 61.99,
+      "risk": 4.79,
+      "battery": 31.0
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "distance": 34.49,
+      "risk": 4.23,
+      "battery": 17.24
+    },
+    {
+      "from": 10,
+      "to": 13,
+      "distance": 49.36,
+      "risk": 7.93,
+      "battery": 24.68
+    },
+    {
+      "from": 10,
+      "to": 14,
+      "distance": 28.46,
+      "risk": 4.09,
+      "battery": 14.23
+    },
+    {
+      "from": 10,
+      "to": 15,
+      "distance": 55.16,
+      "risk": 7.78,
+      "battery": 27.58
+    },
+    {
+      "from": 11,
+      "to": 0,
+      "distance": 51.72,
+      "risk": 8.38,
+      "battery": 25.86
+    },
+    {
+      "from": 11,
+      "to": 1,
+      "distance": 76.77,
+      "risk": 2.63,
+      "battery": 38.39
+    },
+    {
+      "from": 11,
+      "to": 2,
+      "distance": 44.85,
+      "risk": 9.8,
+      "battery": 22.43
+    },
+    {
+      "from": 11,
+      "to": 3,
+      "distance": 4.93,
+      "risk": 1.56,
+      "battery": 2.46
+    },
+    {
+      "from": 11,
+      "to": 4,
+      "distance": 39.6,
+      "risk": 4.73,
+      "battery": 19.8
+    },
+    {
+      "from": 11,
+      "to": 5,
+      "distance": 7.7,
+      "risk": 5.5,
+      "battery": 3.85
+    },
+    {
+      "from": 11,
+      "to": 6,
+      "distance": 55.55,
+      "risk": 8.46,
+      "battery": 27.77
+    },
+    {
+      "from": 11,
+      "to": 7,
+      "distance": 59.98,
+      "risk": 2.57,
+      "battery": 29.99
+    },
+    {
+      "from": 11,
+      "to": 8,
+      "distance": 42.22,
+      "risk": 6.03,
+      "battery": 21.11
+    },
+    {
+      "from": 11,
+      "to": 9,
+      "distance": 27.78,
+      "risk": 4.32,
+      "battery": 13.89
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "distance": 61.99,
+      "risk": 9.3,
+      "battery": 31.0
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "distance": 93.04,
+      "risk": 2.1,
+      "battery": 46.52
+    },
+    {
+      "from": 11,
+      "to": 13,
+      "distance": 108.43,
+      "risk": 3.39,
+      "battery": 54.22
+    },
+    {
+      "from": 11,
+      "to": 14,
+      "distance": 33.67,
+      "risk": 8.38,
+      "battery": 16.84
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "distance": 61.15,
+      "risk": 3.9,
+      "battery": 30.57
+    },
+    {
+      "from": 12,
+      "to": 0,
+      "distance": 41.46,
+      "risk": 9.5,
+      "battery": 20.73
+    },
+    {
+      "from": 12,
+      "to": 1,
+      "distance": 63.77,
+      "risk": 1.46,
+      "battery": 31.89
+    },
+    {
+      "from": 12,
+      "to": 2,
+      "distance": 65.88,
+      "risk": 4.5,
+      "battery": 32.94
+    },
+    {
+      "from": 12,
+      "to": 3,
+      "distance": 96.16,
+      "risk": 1.97,
+      "battery": 48.08
+    },
+    {
+      "from": 12,
+      "to": 4,
+      "distance": 54.37,
+      "risk": 6.16,
+      "battery": 27.18
+    },
+    {
+      "from": 12,
+      "to": 5,
+      "distance": 85.45,
+      "risk": 9.67,
+      "battery": 42.72
+    },
+    {
+      "from": 12,
+      "to": 6,
+      "distance": 44.66,
+      "risk": 3.92,
+      "battery": 22.33
+    },
+    {
+      "from": 12,
+      "to": 7,
+      "distance": 71.56,
+      "risk": 6.82,
+      "battery": 35.78
+    },
+    {
+      "from": 12,
+      "to": 8,
+      "distance": 68.54,
+      "risk": 3.39,
+      "battery": 34.27
+    },
+    {
+      "from": 12,
+      "to": 9,
+      "distance": 76.69,
+      "risk": 4.95,
+      "battery": 38.34
+    },
+    {
+      "from": 12,
+      "to": 10,
+      "distance": 34.49,
+      "risk": 6.14,
+      "battery": 17.24
+    },
+    {
+      "from": 12,
+      "to": 11,
+      "distance": 93.04,
+      "risk": 3.24,
+      "battery": 46.52
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "distance": 15.4,
+      "risk": 7.21,
+      "battery": 7.7
+    },
+    {
+      "from": 12,
+      "to": 14,
+      "distance": 61.13,
+      "risk": 5.51,
+      "battery": 30.56
+    },
+    {
+      "from": 12,
+      "to": 15,
+      "distance": 62.64,
+      "risk": 9.15,
+      "battery": 31.32
+    },
+    {
+      "from": 13,
+      "to": 0,
+      "distance": 56.8,
+      "risk": 3.48,
+      "battery": 28.4
+    },
+    {
+      "from": 13,
+      "to": 1,
+      "distance": 74.21,
+      "risk": 9.59,
+      "battery": 37.1
+    },
+    {
+      "from": 13,
+      "to": 2,
+      "distance": 80.22,
+      "risk": 2.64,
+      "battery": 40.11
+    },
+    {
+      "from": 13,
+      "to": 3,
+      "distance": 111.56,
+      "risk": 1.18,
+      "battery": 55.78
+    },
+    {
+      "from": 13,
+      "to": 4,
+      "distance": 69.74,
+      "risk": 6.94,
+      "battery": 34.87
+    },
+    {
+      "from": 13,
+      "to": 5,
+      "distance": 100.83,
+      "risk": 7.6,
+      "battery": 50.41
+    },
+    {
+      "from": 13,
+      "to": 6,
+      "distance": 59.23,
+      "risk": 5.3,
+      "battery": 29.62
+    },
+    {
+      "from": 13,
+      "to": 7,
+      "distance": 84.3,
+      "risk": 1.38,
+      "battery": 42.15
+    },
+    {
+      "from": 13,
+      "to": 8,
+      "distance": 83.0,
+      "risk": 9.98,
+      "battery": 41.5
+    },
+    {
+      "from": 13,
+      "to": 9,
+      "distance": 91.78,
+      "risk": 2.27,
+      "battery": 45.89
+    },
+    {
+      "from": 13,
+      "to": 10,
+      "distance": 49.36,
+      "risk": 8.83,
+      "battery": 24.68
+    },
+    {
+      "from": 13,
+      "to": 11,
+      "distance": 108.43,
+      "risk": 9.02,
+      "battery": 54.22
+    },
+    {
+      "from": 13,
+      "to": 12,
+      "distance": 15.4,
+      "risk": 2.99,
+      "battery": 7.7
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "distance": 76.47,
+      "risk": 8.78,
+      "battery": 38.24
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "distance": 74.6,
+      "risk": 5.17,
+      "battery": 37.3
+    },
+    {
+      "from": 14,
+      "to": 0,
+      "distance": 22.13,
+      "risk": 9.1,
+      "battery": 11.07
+    },
+    {
+      "from": 14,
+      "to": 1,
+      "distance": 49.56,
+      "risk": 8.99,
+      "battery": 24.78
+    },
+    {
+      "from": 14,
+      "to": 2,
+      "distance": 20.61,
+      "risk": 7.97,
+      "battery": 10.31
+    },
+    {
+      "from": 14,
+      "to": 3,
+      "distance": 35.89,
+      "risk": 3.6,
+      "battery": 17.95
+    },
+    {
+      "from": 14,
+      "to": 4,
+      "distance": 6.89,
+      "risk": 6.22,
+      "battery": 3.44
+    },
+    {
+      "from": 14,
+      "to": 5,
+      "distance": 26.82,
+      "risk": 9.83,
+      "battery": 13.41
+    },
+    {
+      "from": 14,
+      "to": 6,
+      "distance": 22.13,
+      "risk": 3.89,
+      "battery": 11.07
+    },
+    {
+      "from": 14,
+      "to": 7,
+      "distance": 37.89,
+      "risk": 4.48,
+      "battery": 18.95
+    },
+    {
+      "from": 14,
+      "to": 8,
+      "distance": 20.2,
+      "risk": 7.19,
+      "battery": 10.1
+    },
+    {
+      "from": 14,
+      "to": 9,
+      "distance": 17.72,
+      "risk": 1.56,
+      "battery": 8.86
+    },
+    {
+      "from": 14,
+      "to": 10,
+      "distance": 28.46,
+      "risk": 3.28,
+      "battery": 14.23
+    },
+    {
+      "from": 14,
+      "to": 11,
+      "distance": 33.67,
+      "risk": 2.51,
+      "battery": 16.84
+    },
+    {
+      "from": 14,
+      "to": 12,
+      "distance": 61.13,
+      "risk": 4.74,
+      "battery": 30.56
+    },
+    {
+      "from": 14,
+      "to": 13,
+      "distance": 76.47,
+      "risk": 4.82,
+      "battery": 38.24
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "distance": 51.18,
+      "risk": 6.46,
+      "battery": 25.59
+    },
+    {
+      "from": 15,
+      "to": 0,
+      "distance": 38.86,
+      "risk": 5.47,
+      "battery": 19.43
+    },
+    {
+      "from": 15,
+      "to": 1,
+      "distance": 93.6,
+      "risk": 2.48,
+      "battery": 46.8
+    },
+    {
+      "from": 15,
+      "to": 2,
+      "distance": 71.01,
+      "risk": 1.42,
+      "battery": 35.5
+    },
+    {
+      "from": 15,
+      "to": 3,
+      "distance": 66.0,
+      "risk": 5.72,
+      "battery": 33.0
+    },
+    {
+      "from": 15,
+      "to": 4,
+      "distance": 47.76,
+      "risk": 7.87,
+      "battery": 23.88
+    },
+    {
+      "from": 15,
+      "to": 5,
+      "distance": 54.84,
+      "risk": 9.34,
+      "battery": 27.42
+    },
+    {
+      "from": 15,
+      "to": 6,
+      "distance": 59.69,
+      "risk": 8.56,
+      "battery": 29.84
+    },
+    {
+      "from": 15,
+      "to": 7,
+      "distance": 87.25,
+      "risk": 3.72,
+      "battery": 43.62
+    },
+    {
+      "from": 15,
+      "to": 8,
+      "distance": 71.17,
+      "risk": 8.79,
+      "battery": 35.58
+    },
+    {
+      "from": 15,
+      "to": 9,
+      "distance": 66.51,
+      "risk": 5.21,
+      "battery": 33.26
+    },
+    {
+      "from": 15,
+      "to": 10,
+      "distance": 55.16,
+      "risk": 3.54,
+      "battery": 27.58
+    },
+    {
+      "from": 15,
+      "to": 11,
+      "distance": 61.15,
+      "risk": 1.83,
+      "battery": 30.57
+    },
+    {
+      "from": 15,
+      "to": 12,
+      "distance": 62.64,
+      "risk": 4.98,
+      "battery": 31.32
+    },
+    {
+      "from": 15,
+      "to": 13,
+      "distance": 74.6,
+      "risk": 5.9,
+      "battery": 37.3
+    },
+    {
+      "from": 15,
+      "to": 14,
+      "distance": 51.18,
+      "risk": 3.51,
+      "battery": 25.59
+    }
+  ],
+  "no_fly_zones": [
+    {
+      "id": 0,
+      "vertices": [
+        [
+          21.717929476815417,
+          66.45342808461186
+        ],
+        [
+          32.395678666213705,
+          66.45342808461186
+        ],
+        [
+          32.395678666213705,
+          85.84735065141192
+        ],
+        [
+          21.717929476815417,
+          85.84735065141192
+        ],
+        [
+          21.717929476815417,
+          66.45342808461186
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "vertices": [
+        [
+          34.38477745552443,
+          57.4910674014192
+        ],
+        [
+          45.49425794532618,
+          57.4910674014192
+        ],
+        [
+          45.49425794532618,
+          73.19114380508617
+        ],
+        [
+          34.38477745552443,
+          73.19114380508617
+        ],
+        [
+          34.38477745552443,
+          57.4910674014192
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "vertices": [
+        [
+          55.70177345905684,
+          36.16070368168867
+        ],
+        [
+          69.26643588232835,
+          36.16070368168867
+        ],
+        [
+          69.26643588232835,
+          51.09289178537647
+        ],
+        [
+          55.70177345905684,
+          51.09289178537647
+        ],
+        [
+          55.70177345905684,
+          36.16070368168867
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "vertices": [
+        [
+          21.667594878201413,
+          22.69780321878673
+        ],
+        [
+          34.080710154031266,
+          22.69780321878673
+        ],
+        [
+          34.080710154031266,
+          33.073369794051594
+        ],
+        [
+          21.667594878201413,
+          33.073369794051594
+        ],
+        [
+          21.667594878201413,
+          22.69780321878673
+        ]
+      ]
+    }
+  ]
+}
